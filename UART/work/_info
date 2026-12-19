@@ -1,0 +1,111 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dE:/modelsim
+vbaud_gen
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z1 !s110 1797656204
+!i10b 1
+!s100 VYMPDh0o^]i1W=MN92Yca1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IPf@Y:UUmj3XK841_kf5G81
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+S1
+Z4 dC:/Users/Windows/Downloads/UART COPY/UART
+w1797656198
+8D:/Embedded_proj/UART/baud_gen.sv
+FD:/Embedded_proj/UART/baud_gen.sv
+!i122 8
+L0 17 32
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1797656203.000000
+!s107 D:/Embedded_proj/UART/baud_gen.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/Embedded_proj/UART/baud_gen.sv|
+!i113 1
+Z6 o-work work -sv
+Z7 tCvgOpt 0
+vtb_baud_gen
+R0
+R1
+!i10b 1
+!s100 CMmT<A^VEl:RSbY4<oW`N2
+R2
+I9P1Z=>ZK1oiaO>YMRm7WA2
+R3
+S1
+R4
+w1797306353
+8D:/Embedded_proj/UART/tb_baud_gen.sv
+FD:/Embedded_proj/UART/tb_baud_gen.sv
+!i122 9
+L0 4 39
+R5
+r1
+!s85 0
+31
+Z8 !s108 1797656204.000000
+!s107 D:/Embedded_proj/UART/tb_baud_gen.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/Embedded_proj/UART/tb_baud_gen.sv|
+!i113 1
+R6
+R7
+vtb_uart_tx
+R0
+R1
+!i10b 1
+!s100 RF`BEHjidRnR]z[lU:RPT0
+R2
+IVOo3d@AMZRRV40=0fl^`Q1
+R3
+S1
+R4
+w1797325770
+8D:/Embedded_proj/UART/testbench/tb_uart_tx.sv
+FD:/Embedded_proj/UART/testbench/tb_uart_tx.sv
+!i122 10
+L0 4 63
+R5
+r1
+!s85 0
+31
+R8
+!s107 D:/Embedded_proj/UART/testbench/tb_uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/Embedded_proj/UART/testbench/tb_uart_tx.sv|
+!i113 1
+R6
+R7
+vuart_tx
+R0
+R1
+!i10b 1
+!s100 PaC:gYmW7E14W0OE>o:gY2
+R2
+I=<R^LL^?Eoh58di9OinZk0
+R3
+S1
+R4
+w1797656200
+8D:/Embedded_proj/UART/uart_tx.sv
+FD:/Embedded_proj/UART/uart_tx.sv
+!i122 11
+L0 16 74
+R5
+r1
+!s85 0
+31
+R8
+!s107 D:/Embedded_proj/UART/uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/Embedded_proj/UART/uart_tx.sv|
+!i113 1
+R6
+R7
